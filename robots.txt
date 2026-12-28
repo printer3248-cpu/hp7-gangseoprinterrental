@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://gangseoprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:11ba2b66d0cfe6a8705d69e7ffe1015ebe66991467e86616e9de01fdb5a60950:zUJ7VI/RR32PAvbFe+atBQ==
